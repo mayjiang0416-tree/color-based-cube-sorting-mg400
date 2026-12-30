@@ -1,0 +1,414 @@
+{
+  "version": 2,
+  "camera": {
+    "source": "real",
+    "index": 0,
+    "size": [
+      640,
+      480
+    ]
+  },
+  "areas": [
+    {
+      "name": "OrangeAtPick",
+      "rect": [
+        119,
+        161,
+        343,
+        333
+      ],
+      "rgb": {
+        "r_min": 180,
+        "r_max": 250,
+        "g_min": 100,
+        "g_max": 140,
+        "b_min": 80,
+        "b_max": 120
+      },
+      "min_pixels": 100
+    },
+    {
+      "name": "BlueAtPick",
+      "rect": [
+        126,
+        174,
+        343,
+        330
+      ],
+      "rgb": {
+        "r_min": 20,
+        "r_max": 50,
+        "g_min": 90,
+        "g_max": 120,
+        "b_min": 130,
+        "b_max": 160
+      },
+      "min_pixels": 100
+    }
+  ],
+  "robot": {
+    "version": 1,
+    "points": [
+      {
+        "id": "5224dcd4da67497ebac3be52993f036c",
+        "name": "Pick",
+        "pose": [
+          289.70220731097425,
+          128.89445718447385,
+          -70.7421646118164,
+          -2.5549583435058594
+        ],
+        "joints": [
+          23.985263974633508,
+          41.31300836449042,
+          58.07642323153907,
+          -26.54022216796875
+        ],
+        "frame": {
+          "user": 0,
+          "tool": 0
+        },
+        "source": "real",
+        "host": "192.168.1.6",
+        "recorded_mode": 5,
+        "recorded_at": "2026-12-11T12:34:30.367090+02:00"
+      },
+      {
+        "id": "592d9a423df84573b3ae16b42d512dc2",
+        "name": "AbovePick",
+        "pose": [
+          283.62712369588957,
+          131.5033706571252,
+          36.0699348449707,
+          -2.5773468017578125
+        ],
+        "joints": [
+          24.874740729653197,
+          15.572446274474355,
+          26.729392179076825,
+          -27.45208740234375
+        ],
+        "frame": {
+          "user": 0,
+          "tool": 0
+        },
+        "source": "real",
+        "host": "192.168.1.6",
+        "recorded_mode": 5,
+        "recorded_at": "2026-12-11T12:35:21.844801+02:00"
+      },
+      {
+        "id": "a913399b793d4f4ab241500bac45304d",
+        "name": "AboveBluePlace",
+        "pose": [
+          24.570394016659673,
+          311.8595145265549,
+          41.11538314819336,
+          58.029335021972656
+        ],
+        "joints": [
+          85.4951567230061,
+          14.893561976245284,
+          25.0908986217594,
+          -27.4658203125
+        ],
+        "frame": {
+          "user": 0,
+          "tool": 0
+        },
+        "source": "real",
+        "host": "192.168.1.6",
+        "recorded_mode": 5,
+        "recorded_at": "2026-12-11T12:36:31.222964+02:00"
+      },
+      {
+        "id": "e2cd98ff0b75471a84787a670630291f",
+        "name": "BluePlace",
+        "pose": [
+          19.164450614533138,
+          299.74674532641484,
+          -75.82026672363281,
+          58.54358673095703
+        ],
+        "joints": [
+          86.34174504598899,
+          39.99283088206645,
+          63.214103340517404,
+          -27.79815673828125
+        ],
+        "frame": {
+          "user": 0,
+          "tool": 0
+        },
+        "source": "real",
+        "host": "192.168.1.6",
+        "recorded_mode": 5,
+        "recorded_at": "2026-12-11T12:37:08.949046+02:00"
+      },
+      {
+        "id": "35b252bb8ed94e0ba760be71711ad446",
+        "name": "AboveOrangePlace",
+        "pose": [
+          -189.57555822320458,
+          264.0222911268708,
+          36.01311111450195,
+          91.6547622680664
+        ],
+        "joints": [
+          125.67941813471978,
+          19.286672765611925,
+          25.517296068425626,
+          -34.024658203125
+        ],
+        "frame": {
+          "user": 0,
+          "tool": 0
+        },
+        "source": "real",
+        "host": "192.168.1.6",
+        "recorded_mode": 5,
+        "recorded_at": "2026-12-11T12:37:51.718992+02:00"
+      },
+      {
+        "id": "5ec8b9abbe2942b69b958064f06434b7",
+        "name": "OrangePlace",
+        "pose": [
+          -195.61236069227772,
+          277.63037176397563,
+          -73.93955993652344,
+          90.4756088256836
+        ],
+        "joints": [
+          125.16768949263962,
+          46.45831547547616,
+          53.61916071122811,
+          -34.69207763671875
+        ],
+        "frame": {
+          "user": 0,
+          "tool": 0
+        },
+        "source": "real",
+        "host": "192.168.1.6",
+        "recorded_mode": 5,
+        "recorded_at": "2026-12-11T12:38:09.920908+02:00"
+      }
+    ],
+    "program": [],
+    "transfer": [
+      {
+        "type": "MoveJ",
+        "point": "@pick_approach"
+      },
+      {
+        "type": "MoveL",
+        "point": "@pick"
+      },
+      {
+        "type": "Grip"
+      },
+      {
+        "type": "MoveL",
+        "point": "@pick_approach"
+      },
+      {
+        "type": "MoveJ",
+        "point": "@place_approach"
+      },
+      {
+        "type": "MoveL",
+        "point": "@place"
+      },
+      {
+        "type": "Release"
+      },
+      {
+        "type": "MoveL",
+        "point": "@place_approach"
+      }
+    ],
+    "assignments": [
+      {
+        "pick_approach": "",
+        "pick": "",
+        "place_approach": "",
+        "place": ""
+      },
+      {
+        "pick_approach": "",
+        "pick": "",
+        "place_approach": "",
+        "place": ""
+      },
+      {
+        "pick_approach": "",
+        "pick": "",
+        "place_approach": "",
+        "place": ""
+      },
+      {
+        "pick_approach": "",
+        "pick": "",
+        "place_approach": "",
+        "place": ""
+      }
+    ],
+    "settings": {
+      "speed": 5,
+      "vacuum_channel": 1,
+      "pressure_channel": 2,
+      "vacuum_on": 1,
+      "pressure_on": 1,
+      "grip_wait": 0.3,
+      "pressure_wait": 0.3
+    }
+  },
+  "program": [
+    {
+      "type": "While",
+      "source": "run"
+    },
+    {
+      "type": "DO",
+      "channel": 4,
+      "on": 0
+    },
+    {
+      "type": "DO",
+      "channel": 3,
+      "on": 0
+    },
+    {
+      "type": "Wait",
+      "seconds": 1.5
+    },
+    {
+      "type": "DO",
+      "channel": 3,
+      "on": 1
+    },
+    {
+      "type": "If",
+      "signal": "OrangeAtPick",
+      "equals": 1
+    },
+    {
+      "type": "MoveJ",
+      "point": "592d9a423df84573b3ae16b42d512dc2"
+    },
+    {
+      "type": "MoveL",
+      "point": "5224dcd4da67497ebac3be52993f036c"
+    },
+    {
+      "type": "DO",
+      "channel": 1,
+      "on": 1
+    },
+    {
+      "type": "Wait",
+      "seconds": 1.0
+    },
+    {
+      "type": "MoveL",
+      "point": "592d9a423df84573b3ae16b42d512dc2"
+    },
+    {
+      "type": "MoveJ",
+      "point": "35b252bb8ed94e0ba760be71711ad446"
+    },
+    {
+      "type": "MoveL",
+      "point": "5ec8b9abbe2942b69b958064f06434b7"
+    },
+    {
+      "type": "DO",
+      "channel": 1,
+      "on": 0
+    },
+    {
+      "type": "DO",
+      "channel": 2,
+      "on": 1
+    },
+    {
+      "type": "Wait",
+      "seconds": 1.0
+    },
+    {
+      "type": "DO",
+      "channel": 2,
+      "on": 0
+    },
+    {
+      "type": "MoveL",
+      "point": "35b252bb8ed94e0ba760be71711ad446"
+    },
+    {
+      "type": "EndIf"
+    },
+    {
+      "type": "If",
+      "signal": "BlueAtPick",
+      "equals": 1
+    },
+    {
+      "type": "MoveJ",
+      "point": "592d9a423df84573b3ae16b42d512dc2"
+    },
+    {
+      "type": "MoveL",
+      "point": "5224dcd4da67497ebac3be52993f036c"
+    },
+    {
+      "type": "DO",
+      "channel": 1,
+      "on": 1
+    },
+    {
+      "type": "Wait",
+      "seconds": 1.0
+    },
+    {
+      "type": "MoveL",
+      "point": "592d9a423df84573b3ae16b42d512dc2"
+    },
+    {
+      "type": "MoveJ",
+      "point": "a913399b793d4f4ab241500bac45304d"
+    },
+    {
+      "type": "MoveL",
+      "point": "e2cd98ff0b75471a84787a670630291f"
+    },
+    {
+      "type": "DO",
+      "channel": 1,
+      "on": 0
+    },
+    {
+      "type": "DO",
+      "channel": 2,
+      "on": 1
+    },
+    {
+      "type": "Wait",
+      "seconds": 1.0
+    },
+    {
+      "type": "DO",
+      "channel": 2,
+      "on": 0
+    },
+    {
+      "type": "MoveL",
+      "point": "a913399b793d4f4ab241500bac45304d"
+    },
+    {
+      "type": "EndIf"
+    },
+    {
+      "type": "EndWhile"
+    }
+  ]
+}
